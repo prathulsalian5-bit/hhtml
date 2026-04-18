@@ -1,0 +1,95 @@
+<!Doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Music Website</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!--HEADER PART-->
+        <header class="header">
+            <div class="logo">
+                <span class="brand">Yamaha</span>Music Store
+                </div>
+            <nav class="nav">
+                <a herf="#">Home</a>
+                <a herf="#">Solutions</a>
+                <a herf="#">Pricing</a>
+                <a herf="#">Templates</a>
+                <a herf="#">Resources</a>
+            </nav>
+        </header>
+        <!--MAIN CONTENT-->
+        <section class="main">
+            <!--TEXT PART-->
+            <div>
+            <h1>
+                We Have<span>Everything</span><br>
+                Any Musician May<br>need.
+            </h1>
+            <P>Yamaha Music Store provides musical instruments,sound systems and accessories for all musicians.</P>
+            <a herf="#pricing" class="btn">Get Started</a>
+        </div>
+
+
+
+
+
+        <!--Image Part-->
+        <div class="image-part">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5c70qN5T8s7JZeP-X60JiR6dMm9Ri5IDFyw&s"ailt="Guitar">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRECJNgR1zY9cHRt7g99leStf8WfDXDedIQ-w&s"alt="Saxophone">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwxyWgEbfxn7_Zjpzxhx_pzKtjiBSYrVV6ag&s"alt="Violin">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUWR_NX1uBeXQTxl4g6uSFN_851C45rBXFBw&s"alt="Flute">
+        </div>
+            </section>
+        </section>
+        <section class="section" id="solutions">
+            <h2>our solutions</h2>
+            <p>Instruments,studio equipment,sound systems and accessories.</p>
+        </section>
+        <section class="section" id="pricing">
+            <h2>Pricing</h2>
+            <p>Affordable pricing for beginners and professionals.</p>
+            <button onclick="showAlert()">Buy Now</button>
+            <div class ="product">
+                <img src="https://5.imimg.com/data5/AA/TY/MY-2619138/black-guitar-500x500.jpg">
+                <h3>Acoustic Guitar</h3>
+                <p class="price">5,999</p>
+                <button onclick="addToCart('Acoustic Guitar')">Add to cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRECJNgR1zY9cHRt7g99leStf8WfDXDedIQ-w&s">
+                    <h3>Saxophone</h3>
+                    <p class="price">12,499</p>
+                    <button onclick="addToCart('Saxophone')">Add to cart</button>
+
+                </div>
+            </div>
+            <div class="product">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwxyWgEbfxn7_Zjpzxhx_pzKtjiBSYrVV6ag&s">
+                <h3>Violin</h3>
+                <p class="price">4,299</p>
+                <button onclick="addToCart('Violin')">Add to cart</button>
+            </div>
+            <div class="product">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUWR_NX1uBeXQTxl4g6uSFN_851C45rBXFBw&s">
+                <h3>flute</h3>
+                <p class="price">1,299</p>
+                <button onclick="addTocart('Flute')">Add to Cart</button>
+            </div>
+        </section>
+        <section class="section" id="templates">
+            <h2>Templates</h2>
+            <p>Music learning templates and practice guides.</p>
+        </section>
+        <section class="section" id="resources">
+            <h2>Resources</h2>
+            <p>Blogs,tutortrials and music learnung materials.</p>
+        </section>
+        <footer class="footer">
+            <p>2026 Yamaha Music Store.All Rights Reserved.</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
